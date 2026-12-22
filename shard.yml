@@ -1,0 +1,10 @@
+name: ara3837
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Braille Touch Trainer — hands-on braille & tactile relief trainer with progressive exercises and immediate feedback (ARA 3837, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3837:
+    main: src/main.cr
