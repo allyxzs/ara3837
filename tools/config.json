@@ -1,0 +1,33 @@
+{
+ "n": 3837,
+ "name": "Braille Touch Trainer",
+ "function": "hands-on braille & tactile relief trainer with progressive exercises and immediate feedback",
+ "palette": "#e2e8f0",
+ "layout": "ledger",
+ "port": 38370,
+ "defaults": [
+  5.0,
+  32.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  160.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 34 H106 M14 66 H106 M38 14 V106 M74 14 V106\" stroke=\"#e2e8f0\" stroke-width=\"7\"/><circle cx=\"38\" cy=\"66\" r=\"9\" fill=\"#e2e8f0\"/><circle cx=\"88\" cy=\"34\" r=\"7\" fill=\"#e2e8f0\" opacity=\".7\"/></svg>"
+}
